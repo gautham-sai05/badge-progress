@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "items": [
+    { "name": "Test A", "value": "sample 1" },
+    { "name": "HackerRank", "value": "test 5 star", "score": 100 },
+    { "name": "TwelveChars1", "value": "sixteen chars 16" }
+  ]
+}
