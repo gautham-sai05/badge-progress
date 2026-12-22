@@ -1,8 +1,9 @@
 {
   "v": 1,
   "items": [
-    { "name": "Test A", "value": "sample 1" },
+    { "name": "Test A", "value": "sample 2" },
     { "name": "HackerRank", "value": "test 5 star", "score": 100 },
-    { "name": "TwelveChars1", "value": "sixteen chars 16" }
+    { "name": "AtCoder", "value": "test 1204" },
+    { "name": "Kaggle", "value": "test Expert" }
   ]
 }
